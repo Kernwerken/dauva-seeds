@@ -104,7 +104,7 @@
           "const": 1311366821
         },
         "repository": {
-          "const": "Deucarian/dauva-seeds"
+          "const": "Kernwerken/dauva-seeds"
         },
         "targetRef": {
           "enum": [

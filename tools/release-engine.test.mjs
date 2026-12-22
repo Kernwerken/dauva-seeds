@@ -80,7 +80,7 @@ const publicationPayload = {
   archiveDigest: digest("8"),
   sourceEnvironment: "develop",
   repositoryId: 1311366821,
-  repository: "Deucarian/dauva-seeds",
+  repository: "Kernwerken/dauva-seeds",
   targetRef: "refs/heads/develop",
   baseGitCommit: input.baseGitCommit,
   baseRegistryDigest: input.baseRegistryDigest,

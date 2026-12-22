@@ -25,13 +25,13 @@ const changes = parseNameStatus(
   ].join("\n"),
 );
 const event = {
-  repository: { full_name: "Deucarian/dauva-seeds" },
+  repository: { full_name: "Kernwerken/dauva-seeds" },
   pull_request: {
     draft: true,
     base: { ref: "main" },
     head: {
       ref: "automation/seed-image-updates",
-      repo: { full_name: "Deucarian/dauva-seeds" },
+      repo: { full_name: "Kernwerken/dauva-seeds" },
     },
   },
 };

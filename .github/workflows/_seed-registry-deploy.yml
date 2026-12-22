@@ -63,7 +63,7 @@ jobs:
         run: |
           set -euo pipefail
           test "${{ github.repository_id }}" = "1311366821"
-          test "${{ github.repository }}" = "Deucarian/dauva-seeds"
+          test "${{ github.repository }}" = "Kernwerken/dauva-seeds"
           test "$(git -C registry rev-parse HEAD)" = "${{ inputs.registry_commit }}"
           gh api "repos/${{ github.repository }}" > "$RUNNER_TEMP/repository.json"
           branch="${TARGET_REF#refs/heads/}"

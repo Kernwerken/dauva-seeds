@@ -1,6 +1,6 @@
 # Dauva Seeds
 
-`Deucarian/dauva-seeds` is the canonical source for Dauva's versioned Pods,
+`Kernwerken/dauva-seeds` is the canonical source for Dauva's versioned Pods,
 Seeds, registry schemas, validation rules, and native Server platform design.
 
 The Seed Registry contains small, curated, reproducible manifests. It does not
