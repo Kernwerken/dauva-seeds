@@ -4,7 +4,7 @@ import { resolvePublicationMerge } from "./resolve-publication-merge.mjs";
 
 const publicationId = "423e4567-e89b-42d3-a456-426614174003";
 const event = {
-  repository: { id: 1311366821, full_name: "Deucarian/dauva-seeds" },
+  repository: { id: 1311366821, full_name: "Kernwerken/dauva-seeds" },
   ref: "refs/heads/develop",
   before: "a".repeat(40),
   after: "b".repeat(40),

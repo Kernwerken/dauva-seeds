@@ -19,9 +19,9 @@ const audiences = {
   production: "dauva-seed-publication-production-v1",
 };
 const repositoryId = 1311366821;
-const repository = "Deucarian/dauva-seeds";
+const repository = "Kernwerken/dauva-seeds";
 const deploymentWorkflowRef =
-  "Deucarian/dauva-seeds/.github/workflows/_seed-registry-deploy.yml@refs/heads/main";
+  "Kernwerken/dauva-seeds/.github/workflows/_seed-registry-deploy.yml@refs/heads/main";
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [command, ...argumentsList] = process.argv.slice(2);

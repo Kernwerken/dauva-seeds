@@ -68,8 +68,8 @@ The first release uses the following decisions:
   A trusted workflow verifies and transactionally applies its deterministic
   release bundle to a proposal branch, then opens or resumes a protected pull
   request. A human review and protected merge remain mandatory.
-- Develop proposals target only `Deucarian/dauva-seeds:develop`; Production
-  proposals target only `Deucarian/dauva-seeds:main`. Content, credentials,
+- Develop proposals target only `Kernwerken/dauva-seeds:develop`; Production
+  proposals target only `Kernwerken/dauva-seeds:main`. Content, credentials,
   receipts, state, or callbacks may never cross those environments.
 - Candidate code may execute only on an explicitly enrolled, dedicated
   non-production Proof Leaf.

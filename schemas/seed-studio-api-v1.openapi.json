@@ -2378,7 +2378,7 @@
               {
                 "type": "string",
                 "format": "uri",
-                "pattern": "^https://github\\.com/Deucarian/dauva-seeds/pull/[1-9][0-9]*$"
+                "pattern": "^https://github\\.com/Kernwerken/dauva-seeds/pull/[1-9][0-9]*$"
               },
               {
                 "type": "null"

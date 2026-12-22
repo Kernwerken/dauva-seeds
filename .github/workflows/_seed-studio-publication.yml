@@ -56,7 +56,7 @@ jobs:
         run: |
           set -euo pipefail
           test "${{ github.repository_id }}" = "1311366821"
-          test "${{ github.repository }}" = "Deucarian/dauva-seeds"
+          test "${{ github.repository }}" = "Kernwerken/dauva-seeds"
           gh api "repos/${{ github.repository }}" > "$RUNNER_TEMP/repository.json"
           branch="${TARGET_REF#refs/heads/}"
           gh api "repos/${{ github.repository }}/branches/$branch/protection" > "$RUNNER_TEMP/protection.json"
@@ -252,7 +252,7 @@ jobs:
           git diff --cached --quiet && { echo 'No Registry change was produced.' >&2; exit 1; }
           GIT_AUTHOR_DATE="$CREATED_AT" GIT_COMMITTER_DATE="$CREATED_AT" \
             git commit -m "Publish Seed Registry ${{ inputs.publication_id }}"
-          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/Deucarian/dauva-seeds.git"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/Kernwerken/dauva-seeds.git"
           if git ls-remote --exit-code --heads origin "$BRANCH" > /dev/null 2>&1; then
             git fetch origin "$BRANCH:refs/remotes/origin/publication-existing"
             test "$(git rev-parse HEAD^{tree})" = "$(git rev-parse refs/remotes/origin/publication-existing^{tree})"
@@ -270,17 +270,17 @@ jobs:
           set -euo pipefail
           base="${BASE_BRANCH#refs/heads/}"
           marker='<!-- dauva-seed-publication:${{ inputs.publication_id }} -->'
-          existing="$(gh pr list --repo Deucarian/dauva-seeds --state all --head "$BRANCH" --base "$base" --json number,state,body --jq 'length')"
+          existing="$(gh pr list --repo Kernwerken/dauva-seeds --state all --head "$BRANCH" --base "$base" --json number,state,body --jq 'length')"
           if [ "$existing" = 0 ]; then
-            gh pr create --repo Deucarian/dauva-seeds --head "$BRANCH" --base "$base" \
+            gh pr create --repo Kernwerken/dauva-seeds --head "$BRANCH" --base "$base" \
               --title "Publish Seed Registry ${{ inputs.publication_id }}" \
               --body "$marker
 
           Generated from a cryptographically verified Dauva Seed Studio export. This proposal still requires the protected validation check and explicit human approval."
           else
             test "$existing" = 1
-            state="$(gh pr list --repo Deucarian/dauva-seeds --state all --head "$BRANCH" --base "$base" --json state --jq '.[0].state')"
-            body="$(gh pr list --repo Deucarian/dauva-seeds --state all --head "$BRANCH" --base "$base" --json body --jq '.[0].body')"
+            state="$(gh pr list --repo Kernwerken/dauva-seeds --state all --head "$BRANCH" --base "$base" --json state --jq '.[0].state')"
+            body="$(gh pr list --repo Kernwerken/dauva-seeds --state all --head "$BRANCH" --base "$base" --json body --jq '.[0].body')"
             test "$state" = OPEN
             grep -Fqx "$marker" <<< "$body"
           fi

@@ -5,7 +5,7 @@ import { pathToFileURL } from "node:url";
 import { ed25519KeyId } from "./proof-crypto.mjs";
 
 const repositoryId = 1311366821;
-const repositoryName = "Deucarian/dauva-seeds";
+const repositoryName = "Kernwerken/dauva-seeds";
 const environmentTargets = {
   develop: {
     ref: "refs/heads/develop",

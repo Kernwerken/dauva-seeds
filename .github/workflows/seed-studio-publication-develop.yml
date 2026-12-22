@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   foundation:
-    uses: Deucarian/dauva-seeds/.github/workflows/_seed-studio-publication.yml@main
+    uses: Kernwerken/dauva-seeds/.github/workflows/_seed-studio-publication.yml@main
     with:
       publication_id: ${{ github.event.client_payload.publication_id }}
       publication_attempt: ${{ github.event.client_payload.publication_attempt }}
