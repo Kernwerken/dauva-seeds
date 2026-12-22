@@ -8,7 +8,7 @@ const markerPattern = /<!-- dauva-seed-publication:([0-9a-f]{8}-[0-9a-f]{4}-[1-5
 export function resolvePublicationMerge(event, pullRequests) {
   if (
     event?.repository?.id !== 1311366821 ||
-    event?.repository?.full_name !== "Deucarian/dauva-seeds" ||
+    event?.repository?.full_name !== "Kernwerken/dauva-seeds" ||
     !/^[a-f0-9]{40}$/.test(event?.after ?? "") ||
     !/^[a-f0-9]{40}$/.test(event?.before ?? "") ||
     !["refs/heads/develop", "refs/heads/main"].includes(event?.ref)

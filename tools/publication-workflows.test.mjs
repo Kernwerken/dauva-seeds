@@ -26,7 +26,7 @@ test("publication entry workflows are environment-fixed and API-dispatched", asy
     assert.doesNotMatch(document, /group:.*publication_attempt/);
     assert.match(
       document,
-      /Deucarian\/dauva-seeds\/\.github\/workflows\/_seed-studio-publication\.yml@main/,
+      /Kernwerken\/dauva-seeds\/\.github\/workflows\/_seed-studio-publication\.yml@main/,
     );
   }
   assert.match(develop, /environment: develop/);

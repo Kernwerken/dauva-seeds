@@ -10,7 +10,7 @@
       "archiveDigest": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
       "sourceEnvironment": "develop",
       "repositoryId": 1311366821,
-      "repository": "Deucarian/dauva-seeds",
+      "repository": "Kernwerken/dauva-seeds",
       "targetRef": "refs/heads/develop",
       "baseGitCommit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       "baseRegistryDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -18,11 +18,11 @@
       "createdAtUtc": "2026-08-10T10:00:00.000Z",
       "claimBeforeUtc": "2026-08-10T11:00:00.000Z"
     },
-    "publicationDigest": "sha256:548c9af10f02ea4c7bb57d9b861ad69fb6de380352d122198908049ca79dbb07",
+    "publicationDigest": "sha256:eda6d4130653a2e4c69f786b55b797b12c6337683b000f06ed9a5d8e92874e5f",
     "studioAttestation": {
       "algorithm": "Ed25519",
       "keyId": "sha256:21fe31dfa154a261626bf854046fd2271b7bed4b6abe45aa58877ef47f9721b9",
-      "signature": "NTJk5AwItSPEwsSzJGGYxuKmLy5iIGgHwSRYTX2FKkmemRtTHdsL-s2EkxLwb-tgp8dM2DeXNaorGxOnxZvaBw"
+      "signature": "6KFeMgHqCQhnrkOjo1lizALGieS6ovkza5_PmeNZZC8CEXZgVTDj1J5O_s2xmbM-CumJ-iIJEh0hdhCDz4o8Aw"
     }
   },
   "deployment": {
@@ -32,7 +32,7 @@
       "publicationId": "423e4567-e89b-42d3-a456-426614174003",
       "environment": "develop",
       "repositoryId": 1311366821,
-      "repository": "Deucarian/dauva-seeds",
+      "repository": "Kernwerken/dauva-seeds",
       "targetRef": "refs/heads/develop",
       "commitSha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
       "previousCommitSha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -40,7 +40,7 @@
       "registryFileDigest": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
       "workflowRunId": 30826362679,
       "workflowRunAttempt": 1,
-      "jobWorkflowRef": "Deucarian/dauva-seeds/.github/workflows/_seed-registry-deploy.yml@refs/heads/main",
+      "jobWorkflowRef": "Kernwerken/dauva-seeds/.github/workflows/_seed-registry-deploy.yml@refs/heads/main",
       "deployedAtUtc": "2026-08-10T10:20:00.000Z",
       "verifiedAtUtc": "2026-08-10T10:21:00.000Z",
       "health": {
@@ -48,6 +48,6 @@
         "apiRegistryDigest": "sha256:7777777777777777777777777777777777777777777777777777777777777777"
       }
     },
-    "deploymentDigest": "sha256:acae50d8d60f983988615d4781e68e5071eb43e0c982b77d9f5a462d21b879d2"
+    "deploymentDigest": "sha256:300db56a3569f66579d3b5b9133729dbda1c33b79611055918bc3b947d9d651e"
   }
 }

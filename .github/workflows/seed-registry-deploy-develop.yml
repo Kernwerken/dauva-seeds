@@ -45,7 +45,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: Deucarian/dauva-seeds/.github/workflows/_seed-registry-deploy.yml@main
+    uses: Kernwerken/dauva-seeds/.github/workflows/_seed-registry-deploy.yml@main
     with:
       publication_id: ${{ needs.identify.outputs.publication_id }}
       environment: develop
