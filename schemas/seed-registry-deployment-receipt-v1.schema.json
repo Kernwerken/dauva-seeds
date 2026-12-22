@@ -76,7 +76,7 @@
           "const": 1311366821
         },
         "repository": {
-          "const": "Deucarian/dauva-seeds"
+          "const": "Kernwerken/dauva-seeds"
         },
         "targetRef": {
           "enum": [
@@ -114,7 +114,7 @@
           "maximum": 1000
         },
         "jobWorkflowRef": {
-          "const": "Deucarian/dauva-seeds/.github/workflows/_seed-registry-deploy.yml@refs/heads/main"
+          "const": "Kernwerken/dauva-seeds/.github/workflows/_seed-registry-deploy.yml@refs/heads/main"
         },
         "deployedAtUtc": {
           "$ref": "#/$defs/timestamp"

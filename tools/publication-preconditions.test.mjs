@@ -23,7 +23,7 @@ const valid = {
   activation: "enabled-v1",
   repository: {
     id: 1311366821,
-    full_name: "Deucarian/dauva-seeds",
+    full_name: "Kernwerken/dauva-seeds",
     archived: false,
     disabled: false,
   },

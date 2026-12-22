@@ -1,7 +1,7 @@
 {
   "schemaVersion": "dauva.dev/registry/v1",
   "source": {
-    "repository": "Deucarian/dauva-seeds"
+    "repository": "Kernwerken/dauva-seeds"
   },
   "pods": [
     {
@@ -8129,5 +8129,5 @@
       "upstreamId": "1690800"
     }
   ],
-  "registryDigest": "sha256:c2424e20848616396330b8b5195788c25b975a12bca46fbc4a2d1a8d7e61e42f"
+  "registryDigest": "sha256:0f8ecd44b054fd8a2b1b39144f499f9f8892ccefdd3a339a53d722a901abad37"
 }

@@ -242,7 +242,7 @@ export function compiledRegistry(pods, seeds, proofs = [], releases = []) {
   const content = {
     schemaVersion: "dauva.dev/registry/v1",
     source: {
-      repository: "Deucarian/dauva-seeds",
+      repository: "Kernwerken/dauva-seeds",
     },
     pods: compiledPods,
     seeds: compiledSeeds,

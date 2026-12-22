@@ -231,7 +231,7 @@ async function createFixture(t) {
   });
   await execute(
     "git",
-    ["remote", "add", "origin", "https://github.com/Deucarian/dauva-seeds.git"],
+    ["remote", "add", "origin", "https://github.com/Kernwerken/dauva-seeds.git"],
     { cwd: repositoryPath },
   );
   await execute("git", ["add", "."], { cwd: repositoryPath });
@@ -305,7 +305,7 @@ async function createFixture(t) {
       archiveDigest: sha256(archiveBytes),
       sourceEnvironment: "develop",
       repositoryId: 1311366821,
-      repository: "Deucarian/dauva-seeds",
+      repository: "Kernwerken/dauva-seeds",
       targetRef: "refs/heads/develop",
       baseGitCommit,
       baseRegistryDigest: baseRegistry.registryDigest,
